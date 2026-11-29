@@ -1,5 +1,122 @@
 [
   {
+    "slug": "/reports/weekly/2026-11-28",
+    "date": "2026-11-29",
+    "title": "GB Metered Electricity Generation: 2026-11-22–2026-11-28",
+    "period": "2026-11-22 to 2026-11-28",
+    "intro": "Seven complete Europe/London reporting days. Provisional, source-revisable readings; this is not a whole-system generation total.",
+    "summary": "Transmission-metered generation excluding pumped storage averaged 34.86 GW. Wind and natural hydro supplied 35.55% of that metered energy. Embedded estimates and imports are excluded.",
+    "takeaway": "Historical generation comparisons do not establish the cheapest or lowest-carbon time to use electricity today.",
+    "metrics": [
+      [
+        "Average transmission-metered generation",
+        "34.86 GW"
+      ],
+      [
+        "Metered energy excluding pumped storage",
+        "5857020.00 MWh"
+      ],
+      [
+        "Wind + natural hydro share of metered generation",
+        "35.55%"
+      ],
+      [
+        "Highest daily-average metered wind",
+        "14.71 GW on 2026-11-24"
+      ],
+      [
+        "Highest daily-average metered gas",
+        "17.32 GW on 2026-11-26"
+      ]
+    ],
+    "drivers": [
+      "Highest daily-average metered wind: 14.71 GW on 2026-11-24.",
+      "Highest daily-average metered gas: 17.32 GW on 2026-11-26.",
+      "Pumped storage is separate: -9018.00 MWh signed net energy across the window; excluded from the generation denominator."
+    ],
+    "cleanestPeriods": [],
+    "higherCarbonPeriods": [],
+    "highlights": [
+      {
+        "label": "Embedded solar estimate",
+        "value": "Embedded solar: 0.58 GW average across 2026-11-22–2026-11-28; NESO estimate, not included in metered totals."
+      },
+      {
+        "label": "Embedded wind estimate",
+        "value": "Embedded wind: 1.87 GW average across 2026-11-22–2026-11-28; NESO estimate, not included in metered totals."
+      },
+      {
+        "label": "Carbon intensity",
+        "value": "Published actual carbon intensity averaged 158.4 gCO₂/kWh (time-weighted). This is not a marginal-emissions or consumption-weighted measure."
+      }
+    ],
+    "methodologyNote": "Elexon transmission-metered generation; excludes imports, embedded estimates and pumped storage. Renewable share is wind plus natural hydro, excluding biomass. MW interval averages are integrated over half-hour durations. Optional estimates are not added to the denominator. Every included module requires all intervals across the entire window. Latest published Elexon revisions at retrieval are selected; conflicting equal-timestamp records fail validation. Original source responses and hashes are retained. Source-faithful validation is not independent certification. Publication remains provisional; later collections retain revised source evidence without silently rewriting archived reports.",
+    "coverage": {
+      "from": "2026-11-22",
+      "to": "2026-11-28",
+      "days": 7,
+      "reportingDates": [
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "timeBasis": "Europe/London",
+      "definitionVersion": "authoritative-report-v3",
+      "aggregation": "Energy divided by observed duration; shares are energy-weighted, not averages of percentages."
+    },
+    "validation": {
+      "status": "passed",
+      "days": 7,
+      "timeBasis": "Europe/London",
+      "evidencePath": "/data/validation/reports/2026-11-28/07d48d87b3970765a7a7/manifest.json",
+      "dailyCsv": "/data/validation/reports/2026-11-28/07d48d87b3970765a7a7/daily.csv",
+      "checkedAt": "2026-11-29T15:52:30.913Z"
+    },
+    "modules": {
+      "metered": {
+        "status": "passed",
+        "completeDays": 7,
+        "expectedDays": 7,
+        "totalMWh": 5857020,
+        "averageMW": 34863.21428571428,
+        "renewableShare": 35.5525506144763,
+        "signedStorageMWh": -9018
+      },
+      "solar": {
+        "status": "passed",
+        "completeDays": 7,
+        "expectedDays": 7,
+        "totalMWh": 96750.5,
+        "averageMW": 575.8958333333334
+      },
+      "embeddedWind": {
+        "status": "passed",
+        "completeDays": 7,
+        "expectedDays": 7,
+        "totalMWh": 313916.5,
+        "averageMW": 1868.5505952380952
+      },
+      "carbon": {
+        "status": "passed",
+        "completeDays": 7,
+        "expectedDays": 7,
+        "meanActualGCO2PerKWh": 158.35714285714286
+      }
+    },
+    "publicationStatus": "provisional; source records may be revised",
+    "archiveProvenance": {
+      "archivedAt": "2026-11-29T15:52:30.913Z",
+      "definition": "authoritative-report-v3",
+      "timeBasis": "Europe/London",
+      "validationStatus": "passed",
+      "coverage": "7 complete local reporting days"
+    }
+  },
+  {
     "slug": "/reports/weekly/2026-11-27",
     "date": "2026-11-28",
     "title": "GB Metered Electricity Generation: 2026-11-21–2026-11-27",
