@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 3,
+  "validatorVersion": "authoritative-report-v3",
+  "validatorSha256": "1fe2ffb4db58585a898323c31a22d6417be13570249867d7b9211f824de82fee",
+  "runAt": "2026-12-04T15:22:39.653Z",
+  "date": "2026-12-03",
+  "reportDate": "2026-12-03",
+  "status": "passed",
+  "publicationStatus": "provisional; source records may be revised",
+  "period": {
+    "from": "2026-11-27",
+    "to": "2026-12-03",
+    "timeBasis": "Europe/London"
+  },
+  "basis": "Elexon transmission-metered generation; excludes imports, embedded estimates and pumped storage. Renewable share is wind plus natural hydro, excluding biomass.",
+  "days": [
+    {
+      "date": "2026-11-27",
+      "bounds": {
+        "from": "2026-11-27T00:00:00.000Z",
+        "to": "2026-11-28T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 56725.5,
+            "CCGT": 404113.5,
+            "COAL": 0,
+            "NPSHYD": 9926.5,
+            "NUCLEAR": 113395,
+            "OCGT": 2093.5,
+            "OIL": 0,
+            "OTHER": 31486.5,
+            "PS": 4629,
+            "WIND": 309807
+          },
+          "totalMWh": 927547.5,
+          "averageMW": 38647.8125,
+          "renewableShare": 34.4708492017929,
+          "signedStorageMWh": 4629,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-11-28T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "unavailable",
+          "errors": [
+            "The operation was aborted due to timeout"
+          ],
+          "totalMWh": null
+        },
+        "embeddedWind": {
+          "status": "unavailable",
+          "errors": [
+            "The operation was aborted due to timeout"
+          ],
+          "totalMWh": null
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 173.77083333333334,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {
+        "neso": "The operation was aborted due to timeout"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "bounds": {
+        "from": "2026-11-28T00:00:00.000Z",
+        "to": "2026-11-29T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 64074.5,
+            "CCGT": 187622.5,
+            "COAL": 0,
+            "NPSHYD": 7370.5,
+            "NUCLEAR": 113348,
+            "OCGT": 22.5,
+            "OIL": 0,
+            "OTHER": 14147.5,
+            "PS": -3740,
+            "WIND": 347096.5
+          },
+          "totalMWh": 733682,
+          "averageMW": 30570.083333333332,
+          "renewableShare": 48.31343824708797,
+          "signedStorageMWh": -3740,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_SOLAR_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 3106.5,
+          "averageMW": 129.4375,
+          "from": "2026-11-28T00:00:00.000Z",
+          "to": "2026-11-29T00:00:00.000Z",
+          "errors": []
+        },
+        "embeddedWind": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_WIND_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 60127.5,
+          "averageMW": 2505.3125,
+          "from": "2026-11-28T00:00:00.000Z",
+          "to": "2026-11-29T00:00:00.000Z",
+          "errors": []
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 109.10416666666667,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {}
+    },
+    {
+      "date": "2026-11-29",
+      "bounds": {
+        "from": "2026-11-29T00:00:00.000Z",
+        "to": "2026-11-30T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 59221,
+            "CCGT": 204472,
+            "COAL": 0,
+            "NPSHYD": 7871.5,
+            "NUCLEAR": 113089,
+            "OCGT": 48,
+            "OIL": 0,
+            "OTHER": 17207,
+            "PS": -1315,
+            "WIND": 260968
+          },
+          "totalMWh": 662876.5,
+          "averageMW": 27619.854166666668,
+          "renewableShare": 40.55649883500169,
+          "signedStorageMWh": -1315,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-11-30T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_SOLAR_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 32999.5,
+          "averageMW": 1374.9791666666667,
+          "from": "2026-11-29T00:00:00.000Z",
+          "to": "2026-11-30T00:00:00.000Z",
+          "errors": []
+        },
+        "embeddedWind": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_WIND_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 55266.5,
+          "averageMW": 2302.7708333333335,
+          "from": "2026-11-29T00:00:00.000Z",
+          "to": "2026-11-30T00:00:00.000Z",
+          "errors": []
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 122.66666666666667,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {}
+    },
+    {
+      "date": "2026-11-30",
+      "bounds": {
+        "from": "2026-11-30T00:00:00.000Z",
+        "to": "2026-12-01T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 59074.5,
+            "CCGT": 259777.5,
+            "COAL": 0,
+            "NPSHYD": 9941,
+            "NUCLEAR": 98880,
+            "OCGT": 92.5,
+            "OIL": 0,
+            "OTHER": 15942.5,
+            "PS": -4388,
+            "WIND": 392003
+          },
+          "totalMWh": 835711,
+          "averageMW": 34821.291666666664,
+          "renewableShare": 48.09605234345366,
+          "signedStorageMWh": -4388,
+          "revisions": 0,
+          "duplicates": 10,
+          "sourcePublishedAt": "2026-12-01T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "unavailable",
+          "errors": [
+            "The operation was aborted due to timeout"
+          ],
+          "totalMWh": null
+        },
+        "embeddedWind": {
+          "status": "unavailable",
+          "errors": [
+            "The operation was aborted due to timeout"
+          ],
+          "totalMWh": null
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 119.41666666666667,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {
+        "neso": "The operation was aborted due to timeout"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "bounds": {
+        "from": "2026-12-01T00:00:00.000Z",
+        "to": "2026-12-02T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 27379,
+            "CCGT": 238131,
+            "COAL": 0,
+            "NPSHYD": 12545.5,
+            "NUCLEAR": 99165.5,
+            "OCGT": 56,
+            "OIL": 0,
+            "OTHER": 16859,
+            "PS": -7239,
+            "WIND": 390620.5
+          },
+          "totalMWh": 784756.5,
+          "averageMW": 32698.1875,
+          "renewableShare": 51.37466207670787,
+          "signedStorageMWh": -7239,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_SOLAR_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 3328,
+          "averageMW": 138.66666666666666,
+          "from": "2026-12-01T00:00:00.000Z",
+          "to": "2026-12-02T00:00:00.000Z",
+          "errors": []
+        },
+        "embeddedWind": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_WIND_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 99388,
+          "averageMW": 4141.166666666667,
+          "from": "2026-12-01T00:00:00.000Z",
+          "to": "2026-12-02T00:00:00.000Z",
+          "errors": []
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 114.45833333333333,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {}
+    },
+    {
+      "date": "2026-12-02",
+      "bounds": {
+        "from": "2026-12-02T00:00:00.000Z",
+        "to": "2026-12-03T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 50137.5,
+            "CCGT": 386420,
+            "COAL": 0,
+            "NPSHYD": 12731.5,
+            "NUCLEAR": 99028,
+            "OCGT": 2072.5,
+            "OIL": 0,
+            "OTHER": 24149.5,
+            "PS": -1169,
+            "WIND": 192899.5
+          },
+          "totalMWh": 767438.5,
+          "averageMW": 31976.604166666668,
+          "renewableShare": 26.794459751498003,
+          "signedStorageMWh": -1169,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_SOLAR_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 5982.5,
+          "averageMW": 249.27083333333334,
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-03T00:00:00.000Z",
+          "errors": []
+        },
+        "embeddedWind": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_WIND_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 31582.5,
+          "averageMW": 1315.9375,
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-03T00:00:00.000Z",
+          "errors": []
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 197.375,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {}
+    },
+    {
+      "date": "2026-12-03",
+      "bounds": {
+        "from": "2026-12-03T00:00:00.000Z",
+        "to": "2026-12-04T00:00:00.000Z",
+        "count": 48,
+        "basis": "Europe/London"
+      },
+      "status": "passed",
+      "modules": {
+        "metered": {
+          "status": "passed",
+          "kind": "measured",
+          "publicationStatus": "revisable",
+          "unit": "MWh",
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "fuelMWh": {
+            "BIOMASS": 66545,
+            "CCGT": 466383.5,
+            "COAL": 0,
+            "NPSHYD": 12462.5,
+            "NUCLEAR": 90253.5,
+            "OCGT": 8934.5,
+            "OIL": 0,
+            "OTHER": 28076,
+            "PS": 2314,
+            "WIND": 106793.5
+          },
+          "totalMWh": 779448.5,
+          "averageMW": 32477.020833333332,
+          "renewableShare": 15.300048688271259,
+          "signedStorageMWh": 2314,
+          "revisions": 0,
+          "duplicates": 0,
+          "sourcePublishedAt": "2026-12-04T00:00:00.000Z",
+          "errors": []
+        },
+        "solar": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_SOLAR_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 15158.5,
+          "averageMW": 631.6041666666666,
+          "from": "2026-12-03T00:00:00.000Z",
+          "to": "2026-12-04T00:00:00.000Z",
+          "errors": []
+        },
+        "embeddedWind": {
+          "status": "passed",
+          "kind": "estimated",
+          "unit": "MWh",
+          "sourceField": "EMBEDDED_WIND_GENERATION",
+          "sourcePublishedAt": null,
+          "expectedPeriods": 48,
+          "observedPeriods": 48,
+          "totalMWh": 18007,
+          "averageMW": 750.2916666666666,
+          "from": "2026-12-03T00:00:00.000Z",
+          "to": "2026-12-04T00:00:00.000Z",
+          "errors": []
+        },
+        "carbon": {
+          "status": "passed",
+          "actualPeriods": 48,
+          "expectedPeriods": 48,
+          "meanActualGCO2PerKWh": 238.52083333333334,
+          "aggregation": "Time-average of reported half-hour actual intensity; not consumption-weighted",
+          "errors": []
+        }
+      },
+      "sourceErrors": {}
+    }
+  ],
+  "modules": {
+    "metered": {
+      "status": "passed",
+      "completeDays": 7,
+      "expectedDays": 7,
+      "totalMWh": 5491460.5,
+      "averageMW": 32687.26488095238,
+      "renewableShare": 37.75019414234155,
+      "signedStorageMWh": -10908
+    },
+    "solar": {
+      "status": "unavailable",
+      "completeDays": 5,
+      "expectedDays": 7
+    },
+    "embeddedWind": {
+      "status": "unavailable",
+      "completeDays": 5,
+      "expectedDays": 7
+    },
+    "carbon": {
+      "status": "passed",
+      "completeDays": 7,
+      "expectedDays": 7,
+      "meanActualGCO2PerKWh": 153.61607142857142
+    }
+  },
+  "artifacts": [
+    {
+      "file": "elexon-0.json.gz",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?publishDateTimeFrom=2026-11-27T00%3A00%3A00.000Z&publishDateTimeTo=2026-12-01T00%3A00%3A00.000Z&format=json",
+      "retrievedAt": "2026-12-04T15:22:40.501Z",
+      "sha256": "14f9500421c54f8a3d70238155b3bc0bf41177fd4007cb60c993856a2b4cedc3",
+      "bytes": 699899
+    },
+    {
+      "file": "elexon-1.json.gz",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?publishDateTimeFrom=2026-12-01T00%3A00%3A00.000Z&publishDateTimeTo=2026-12-04T15%3A22%3A39.653Z&format=json",
+      "retrievedAt": "2026-12-04T15:22:40.681Z",
+      "sha256": "509a4acadae96008361d93846e7324ce07f9d67d53d177b27123b363ef52bf4b",
+      "bytes": 634991
+    },
+    {
+      "file": "2026-11-27-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-11-27T00:00:00.000Z/2026-11-28T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:11.169Z",
+      "sha256": "80b039a062c625825a8a4d4252a0c1319a0d46ca80ea0ad3e178f189d331a7be",
+      "bytes": 5511
+    },
+    {
+      "file": "2026-11-28-neso.json.gz",
+      "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT%20*%20FROM%20%22177f6fa4-ae49-4182-81ea-0c6b35f26ca6%22%20WHERE%20%22SETTLEMENT_DATE%22%20%3D%20'2026-11-28'%20ORDER%20BY%20%22SETTLEMENT_PERIOD%22",
+      "retrievedAt": "2026-12-04T15:23:11.703Z",
+      "sha256": "b28696b6e5ad40bec652f97760cbb40b2ba70d48b46ecb33d7e056d08afd943e",
+      "bytes": 39778
+    },
+    {
+      "file": "2026-11-28-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-11-28T00:00:00.000Z/2026-11-29T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:12.099Z",
+      "sha256": "894df7ea7061ff910b0e6cc4610d5441a0887a225f3a9f92e03fa4df4655360b",
+      "bytes": 5589
+    },
+    {
+      "file": "2026-11-29-neso.json.gz",
+      "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT%20*%20FROM%20%22177f6fa4-ae49-4182-81ea-0c6b35f26ca6%22%20WHERE%20%22SETTLEMENT_DATE%22%20%3D%20'2026-11-29'%20ORDER%20BY%20%22SETTLEMENT_PERIOD%22",
+      "retrievedAt": "2026-12-04T15:23:12.454Z",
+      "sha256": "f4d8be3ff52fd5dd729ec8ffae3a0a71f647640838ace7e2b1ba3c2123e81c22",
+      "bytes": 39365
+    },
+    {
+      "file": "2026-11-29-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-11-29T00:00:00.000Z/2026-11-30T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:12.653Z",
+      "sha256": "75cec3c5f10d7a12f11e8182c32d71afa7ea23a0b323592151c600e0c3dd39e2",
+      "bytes": 5576
+    },
+    {
+      "file": "2026-11-30-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-11-30T00:00:00.000Z/2026-12-01T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:43.171Z",
+      "sha256": "3e1c2018049b90543b22b96d4ae886a1d9af389abf0ecf28eeba253206c65002",
+      "bytes": 5622
+    },
+    {
+      "file": "2026-12-01-neso.json.gz",
+      "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT%20*%20FROM%20%22177f6fa4-ae49-4182-81ea-0c6b35f26ca6%22%20WHERE%20%22SETTLEMENT_DATE%22%20%3D%20'2026-12-01'%20ORDER%20BY%20%22SETTLEMENT_PERIOD%22",
+      "retrievedAt": "2026-12-04T15:23:43.681Z",
+      "sha256": "28de1509287cc8212c8163052a627356f41601b149d99d2110216529032a6a1e",
+      "bytes": 39978
+    },
+    {
+      "file": "2026-12-01-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-12-01T00:00:00.000Z/2026-12-02T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:44.115Z",
+      "sha256": "7cbe89b33aa505eb5b6c8c77fb040de7cb04677f336b818186b6f6413bfd2ba7",
+      "bytes": 5552
+    },
+    {
+      "file": "2026-12-02-neso.json.gz",
+      "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT%20*%20FROM%20%22177f6fa4-ae49-4182-81ea-0c6b35f26ca6%22%20WHERE%20%22SETTLEMENT_DATE%22%20%3D%20'2026-12-02'%20ORDER%20BY%20%22SETTLEMENT_PERIOD%22",
+      "retrievedAt": "2026-12-04T15:23:44.441Z",
+      "sha256": "ffe409e13d56c0da91cc6bff46952ef15777ab80fdc523ddc2246c4340f6a0b5",
+      "bytes": 40174
+    },
+    {
+      "file": "2026-12-02-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-12-02T00:00:00.000Z/2026-12-03T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:44.859Z",
+      "sha256": "6c9f6d5fad3cd75c5a0e07ddb7f28b431b0e21cdb387acb9b13822d7651f8d21",
+      "bytes": 5583
+    },
+    {
+      "file": "2026-12-03-neso.json.gz",
+      "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT%20*%20FROM%20%22177f6fa4-ae49-4182-81ea-0c6b35f26ca6%22%20WHERE%20%22SETTLEMENT_DATE%22%20%3D%20'2026-12-03'%20ORDER%20BY%20%22SETTLEMENT_PERIOD%22",
+      "retrievedAt": "2026-12-04T15:23:45.177Z",
+      "sha256": "4156b0c1bc73426b423d5be77718350c972575909c5a8e18a2df302f15789a18",
+      "bytes": 39509
+    },
+    {
+      "file": "2026-12-03-carbon.json.gz",
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-12-03T00:00:00.000Z/2026-12-04T00:00:00.000Z",
+      "retrievedAt": "2026-12-04T15:23:45.603Z",
+      "sha256": "0e2b2d935680c3f2ac2bc801b7333fd9efef4235255f29224576f0665a44fe60",
+      "bytes": 5659
+    }
+  ],
+  "limitations": [
+    "Source-faithful arithmetic and interval checks are not independent certification of meters.",
+    "NESO embedded estimates are separate; no whole-system total or renewable share combines them with Elexon.",
+    "Missing optional data does not prevent publication of a complete metered module.",
+    "Carbon is a time-weighted mean of published actual intensity, not energy-weighted or marginal emissions."
+  ],
+  "attribution": [
+    "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+    "NESO Demand Data Update, National Energy System Operator Open Data.",
+    "Carbon Intensity API: https://carbonintensity.org.uk/"
+  ]
+}

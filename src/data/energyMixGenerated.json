@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-03T08:18:02.322Z",
+  "generatedAt": "2026-12-04T15:22:39.653Z",
   "reports": [
     {
-      "slug": "/reports/weekly/2026-12-02",
-      "date": "2026-12-03",
-      "title": "GB Metered Electricity Generation: 2026-11-26–2026-12-02",
-      "period": "2026-11-26 to 2026-12-02",
+      "slug": "/reports/weekly/2026-12-03",
+      "date": "2026-12-04",
+      "title": "GB Metered Electricity Generation: 2026-11-27–2026-12-03",
+      "period": "2026-11-27 to 2026-12-03",
       "intro": "Seven complete Europe/London reporting days. Provisional, source-revisable readings; this is not a whole-system generation total.",
-      "summary": "Transmission-metered generation excluding pumped storage averaged 33.60 GW. Wind and natural hydro supplied 40.16% of that metered energy. Embedded estimates and imports are excluded.",
+      "summary": "Transmission-metered generation excluding pumped storage averaged 32.69 GW. Wind and natural hydro supplied 37.75% of that metered energy. Embedded estimates and imports are excluded.",
       "takeaway": "Historical generation comparisons do not establish the cheapest or lowest-carbon time to use electricity today.",
       "metrics": [
         [
           "Average transmission-metered generation",
-          "33.60 GW"
+          "32.69 GW"
         ],
         [
           "Metered energy excluding pumped storage",
-          "5645570.00 MWh"
+          "5491460.50 MWh"
         ],
         [
           "Wind + natural hydro share of metered generation",
-          "40.16%"
+          "37.75%"
         ],
         [
           "Highest daily-average metered wind",
@@ -28,13 +28,13 @@
         ],
         [
           "Highest daily-average metered gas",
-          "17.32 GW on 2026-11-26"
+          "19.80 GW on 2026-12-03"
         ]
       ],
       "drivers": [
         "Highest daily-average metered wind: 16.33 GW on 2026-11-30.",
-        "Highest daily-average metered gas: 17.32 GW on 2026-11-26.",
-        "Pumped storage is separate: -16427.00 MWh signed net energy across the window; excluded from the generation denominator."
+        "Highest daily-average metered gas: 19.80 GW on 2026-12-03.",
+        "Pumped storage is separate: -10908.00 MWh signed net energy across the window; excluded from the generation denominator."
       ],
       "cleanestPeriods": [],
       "higherCarbonPeriods": [],
@@ -49,22 +49,22 @@
         },
         {
           "label": "Carbon intensity",
-          "value": "Published actual carbon intensity averaged 145.5 gCO₂/kWh (time-weighted). This is not a marginal-emissions or consumption-weighted measure."
+          "value": "Published actual carbon intensity averaged 153.6 gCO₂/kWh (time-weighted). This is not a marginal-emissions or consumption-weighted measure."
         }
       ],
       "methodologyNote": "Elexon transmission-metered generation; excludes imports, embedded estimates and pumped storage. Renewable share is wind plus natural hydro, excluding biomass. MW interval averages are integrated over half-hour durations. Optional estimates are not added to the denominator. Every included module requires all intervals across the entire window. Latest published Elexon revisions at retrieval are selected; conflicting equal-timestamp records fail validation. Original source responses and hashes are retained. Source-faithful validation is not independent certification. Publication remains provisional; later collections retain revised source evidence without silently rewriting archived reports.",
       "coverage": {
-        "from": "2026-11-26",
-        "to": "2026-12-02",
+        "from": "2026-11-27",
+        "to": "2026-12-03",
         "days": 7,
         "reportingDates": [
-          "2026-11-26",
           "2026-11-27",
           "2026-11-28",
           "2026-11-29",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "timeBasis": "Europe/London",
         "definitionVersion": "authoritative-report-v3",
@@ -74,62 +74,62 @@
         "status": "passed",
         "days": 7,
         "timeBasis": "Europe/London",
-        "evidencePath": "/data/validation/reports/2026-12-02/d359b55858c9826ad98c/manifest.json",
-        "dailyCsv": "/data/validation/reports/2026-12-02/d359b55858c9826ad98c/daily.csv",
-        "checkedAt": "2026-12-03T08:18:02.322Z"
+        "evidencePath": "/data/validation/reports/2026-12-03/a21a3f78f4cafda663e4/manifest.json",
+        "dailyCsv": "/data/validation/reports/2026-12-03/a21a3f78f4cafda663e4/daily.csv",
+        "checkedAt": "2026-12-04T15:22:39.653Z"
       },
       "modules": {
         "metered": {
           "status": "passed",
           "completeDays": 7,
           "expectedDays": 7,
-          "totalMWh": 5645570,
-          "averageMW": 33604.583333333336,
-          "renewableShare": 40.15950559465209,
-          "signedStorageMWh": -16427
+          "totalMWh": 5491460.5,
+          "averageMW": 32687.26488095238,
+          "renewableShare": 37.75019414234155,
+          "signedStorageMWh": -10908
         },
         "solar": {
           "status": "unavailable",
-          "completeDays": 0,
+          "completeDays": 5,
           "expectedDays": 7
         },
         "embeddedWind": {
           "status": "unavailable",
-          "completeDays": 0,
+          "completeDays": 5,
           "expectedDays": 7
         },
         "carbon": {
           "status": "passed",
           "completeDays": 7,
           "expectedDays": 7,
-          "meanActualGCO2PerKWh": 145.4970238095238
+          "meanActualGCO2PerKWh": 153.61607142857142
         }
       },
       "publicationStatus": "provisional; source records may be revised"
     }
   ],
-  "latestReportSlug": "/reports/weekly/2026-12-02",
+  "latestReportSlug": "/reports/weekly/2026-12-03",
   "yesterday": {
     "slug": "/yesterday",
-    "date": "2026-12-02",
-    "title": "GB Metered Electricity Summary: 2026-12-02",
-    "summary": "On 2026-12-02, transmission-metered generation excluding pumped storage averaged 31.98 GW. Wind and natural hydro supplied 26.79% of metered energy. Imports and embedded estimates are excluded; source data may be revised.",
+    "date": "2026-12-03",
+    "title": "GB Metered Electricity Summary: 2026-12-03",
+    "summary": "On 2026-12-03, transmission-metered generation excluding pumped storage averaged 32.48 GW. Wind and natural hydro supplied 15.30% of metered energy. Imports and embedded estimates are excluded; source data may be revised.",
     "metrics": [
       [
         "Average transmission-metered generation",
-        "31.98 GW"
+        "32.48 GW"
       ],
       [
         "Wind + natural hydro share",
-        "26.79%"
+        "15.30%"
       ],
       [
         "Average metered wind",
-        "8.04 GW"
+        "4.45 GW"
       ],
       [
         "Embedded solar estimate (separate)",
-        "Unavailable"
+        "0.63 GW"
       ]
     ]
   },
@@ -137,21 +137,21 @@
     "highestRenewableShare": {
       "value": "51.37%",
       "date": "2026-12-01",
-      "text": "Window 2026-11-26–2026-12-02: highest daily wind + natural hydro share of metered generation was 51.37% on 2026-12-01. Excludes embedded estimates, biomass and pumped storage."
+      "text": "Window 2026-11-27–2026-12-03: highest daily wind + natural hydro share of metered generation was 51.37% on 2026-12-01. Excludes embedded estimates, biomass and pumped storage."
     },
     "highestWindGeneration": {
       "value": "16.33 GW",
       "date": "2026-11-30",
-      "text": "Window 2026-11-26–2026-12-02: highest daily-average metered wind was 16.33 GW on 2026-11-30."
+      "text": "Window 2026-11-27–2026-12-03: highest daily-average metered wind was 16.33 GW on 2026-11-30."
     },
     "highestGasGeneration": {
-      "value": "17.32 GW",
-      "date": "2026-11-26",
-      "text": "Window 2026-11-26–2026-12-02: highest daily-average metered gas was 17.32 GW on 2026-11-26."
+      "value": "19.80 GW",
+      "date": "2026-12-03",
+      "text": "Window 2026-11-27–2026-12-03: highest daily-average metered gas was 19.80 GW on 2026-12-03."
     },
     "highestSolarGeneration": {
       "value": "Unavailable",
-      "date": "2026-11-26–2026-12-02",
+      "date": "2026-11-27–2026-12-03",
       "text": "No complete solar-estimate window; no ranking published."
     }
   },
