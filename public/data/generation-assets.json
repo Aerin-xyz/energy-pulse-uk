@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-04T23:45:32.524Z",
+  "checkedAt": "2026-12-05T07:20:31.102Z",
   "settlementDate": "2026-11-29",
   "settlementPeriod": 48,
   "source": "Elexon B1610",
   "canonicalVersion": "gb-assets-v1",
-  "verificationCheckedAt": "2026-12-04T23:45:16.032Z",
+  "verificationCheckedAt": "2026-12-05T07:20:20.473Z",
   "verificationError": null,
   "publicationNote": "Provider row publication time unavailable; settlement run and content revision retained",
   "points": [
