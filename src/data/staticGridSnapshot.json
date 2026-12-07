@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-06T15:58:17.677Z",
+  "generatedAt": "2026-12-07T15:23:27.400Z",
   "definitionVersion": "gb-evidence-v1",
   "sourceFreshness": {
     "generation": {
-      "timestamp": "2026-12-06T13:00:00.000Z"
+      "timestamp": "2026-12-07T14:30:00.000Z"
     },
     "demand": {
-      "timestamp": "2026-12-06T13:00:00.000Z"
+      "timestamp": "2026-12-07T14:30:00.000Z"
     }
   },
-  "timestamp": "2026-12-06T12:30:00Z",
+  "timestamp": "2026-12-07T14:00:00Z",
   "source": "Elexon FUELHH and INDO · cached completed half-hours",
   "status": "snapshot",
   "upstreamStatus": "cached",
   "freshnessNote": "Transmission-metered generation only; excludes embedded estimates, storage and imports. National demand is INDO, not an inferred supply balance.",
   "metrics": {
-    "demandMW": 34989,
-    "generationMW": 34924,
+    "demandMW": 37756,
+    "generationMW": 37374,
     "carbonIntensity": null,
     "carbonIndex": null,
-    "renewableShare": 23.233306608635896,
-    "gasShare": 62.796357805520564,
-    "windMW": 4522,
+    "renewableShare": 29.378712473912344,
+    "gasShare": 53.778027505752654,
+    "windMW": 7023,
     "solarMW": null,
-    "gasMW": 21931,
-    "nuclearMW": 4541,
-    "importsMW": 1438,
-    "exportsMW": 722
+    "gasMW": 20099,
+    "nuclearMW": 4255,
+    "importsMW": 1874,
+    "exportsMW": 1470
   },
   "display": {
-    "demand": "35.0 GW",
-    "generation": "34.9 GW",
+    "demand": "37.8 GW",
+    "generation": "37.4 GW",
     "carbonIntensity": "unavailable",
     "carbonIndex": "unavailable",
-    "renewableShare": "23%",
-    "gasShare": "63%",
-    "wind": "4.5 GW",
+    "renewableShare": "29%",
+    "gasShare": "54%",
+    "wind": "7.0 GW",
     "solar": "not included",
-    "gas": "21.9 GW",
-    "nuclear": "4.5 GW",
-    "importsExports": "0.7 GW net imports"
+    "gas": "20.1 GW",
+    "nuclear": "4.3 GW",
+    "importsExports": "0.4 GW net imports"
   }
 }
