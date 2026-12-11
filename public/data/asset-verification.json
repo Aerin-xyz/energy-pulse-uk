@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-10T06:42:37.159Z",
+  "checkedAt": "2026-12-11T14:46:47.952Z",
   "repd": {
     "url": "https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv",
     "revision": "b511c78af20ac2fe1784b40aa1728b258e08ee5a60ec378203f5192e957485a9",
     "checkedAt": "2026-12-05T22:59:59.101Z"
   },
   "elexon": {
-    "revision": "10f7ab128ae9b245b5f276550602854ab0a62228141d9dc1ceaa9556bc60d322",
-    "checkedAt": "2026-12-09T16:20:20.138Z"
+    "revision": "2ee736ab546d7d3362d55743500e804becbb96bc3df517d1f70a1d4aebd147d6",
+    "checkedAt": "2026-12-11T14:46:47.806Z"
   },
   "note": "Identifier/status checks do not automatically change reviewed site-to-unit mappings or installed capacity.",
   "results": [
