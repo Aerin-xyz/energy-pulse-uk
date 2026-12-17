@@ -15,8 +15,10 @@ export const TrackedLink = ({ eventName, eventLabel, onClick, ...props }: Tracke
   <Link
     {...props}
     onClick={(event) => {
+      if (window.energyAnalyticsAllowed?.()) {
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: eventName, event_label: eventLabel || String(props.to) });
+      }
       onClick?.(event);
     }}
   />

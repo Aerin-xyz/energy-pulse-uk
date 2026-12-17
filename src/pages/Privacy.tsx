@@ -24,7 +24,7 @@ const Privacy = () => {
         <section>
           <h2 className="text-2xl font-semibold text-primary mb-3">Analytics and measurement</h2>
           <p>
-            EnergyMix.info uses Google Analytics 4 and Google Tag Manager to understand aggregate site usage, such as page views, traffic sources and interaction patterns. This helps improve the dashboard, reports and explanatory pages.
+            Only if you allow analytics, EnergyMix.info uses Google Analytics 4 and Google Tag Manager to understand aggregate site usage, such as page views, traffic sources and interaction patterns. This helps improve the dashboard, reports and explanatory pages.
           </p>
         </section>
 
@@ -45,7 +45,7 @@ const Privacy = () => {
         <section>
           <h2 className="text-2xl font-semibold text-primary mb-3">Cookies</h2>
           <p>
-            Analytics, Tag Manager, newsletter and security services may set cookies or similar identifiers. Browser controls can be used to block or delete cookies.
+            Analytics, Tag Manager, newsletter and security services may set cookies or similar identifiers. Use Cookie settings to withdraw analytics consent and remove analytics cookies. Your choice is saved in this browser when storage is available.
           </p>
         </section>
 

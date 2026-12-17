@@ -30,6 +30,7 @@ export const RouteAnalytics = () => {
     previousPath.current = pagePath;
 
     const timer = window.setTimeout(() => {
+      if (!window.energyAnalyticsAllowed?.()) return;
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
         event: 'virtual_page_view',

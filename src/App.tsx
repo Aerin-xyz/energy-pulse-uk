@@ -1,3 +1,4 @@
+import AnalyticsChoice from './components/AnalyticsChoice';
 import {MeaningfulAnalytics} from './components/MeaningfulAnalytics';
 import { RouteStructuredData } from './components/RouteStructuredData';
 import { lazy as reactLazy, Suspense, type ComponentType } from 'react';
@@ -75,7 +76,7 @@ const App = () => (
         <Toaster />
         <Sonner />
 
-          <RouteAnalytics /><MeaningfulAnalytics /><RouteStructuredData />
+          <AnalyticsChoice /><RouteAnalytics /><MeaningfulAnalytics /><RouteStructuredData />
           <SiteFrame><Suspense fallback={<main className="container mx-auto p-12" role="status">Loading this part of the grid…</main>}><Routes>
             <Route path="/" element={<Index />} />
             <Route path="/network-constraints" element={<NetworkConstraints />} />

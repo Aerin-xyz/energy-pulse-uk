@@ -20,8 +20,10 @@ const Newsletter = () => {
     const mailerLiteWindow = window as MailerLiteWindow;
     // MailerLite success handler
     mailerLiteWindow.ml_webform_success_32802782 = function() {
+      if (window.energyAnalyticsAllowed?.()) {
       mailerLiteWindow.dataLayer = mailerLiteWindow.dataLayer || [];
       mailerLiteWindow.dataLayer.push({ event: 'newsletter_signup_success', event_label: 'mailerlite_newsletter_page' });
+      }
       const $ = mailerLiteWindow.ml_jQuery || mailerLiteWindow.jQuery;
       if ($) {
         $('.ml-subscribe-form-32802782 .row-success').show();
@@ -135,6 +137,7 @@ const Newsletter = () => {
                         method="post"
                         target="_blank"
                         onSubmit={() => {
+                          if (!window.energyAnalyticsAllowed?.()) return;
                           window.dataLayer = window.dataLayer || [];
                           window.dataLayer.push({ event: 'newsletter_signup_submit', event_label: 'mailerlite_newsletter_page' });
                         }}

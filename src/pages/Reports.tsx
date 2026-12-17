@@ -5,6 +5,7 @@ import { NewsletterCta } from '@/components/NewsletterCta';
 import generated from '@/data/energyMixGenerated.json';
 import archive from '@/data/reportArchive.json';
 import { reportCoverage, REPORT_COVERAGE_CLARIFIED_AT } from '@/lib/evidence/reportCoverage.mjs';
+import { returnPromptMeasurement, trackMeasurement } from '@/lib/siteAnalytics.mjs';
 import NotFound from './NotFound';
 const reports = archive as typeof generated.reports;
 
@@ -181,6 +182,19 @@ export const WeeklyReportPage = () => {
             <a href={`https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedText}`} target="_blank" rel="noopener noreferrer" className="rounded-md border border-primary/30 px-4 py-2 text-cosmic-cyan hover:bg-primary/10">Share on X</a>
           </div>
         </section>
+
+        <aside className="rounded-lg border border-primary/30 bg-background/40 p-5" aria-labelledby="return-prompt-title">
+          <p className="text-sm uppercase tracking-[0.18em] text-primary/70">Next validated brief</p>
+          <h2 id="return-prompt-title" className="mt-2 text-xl font-semibold">Check the next source-validated report</h2>
+          <p className="mt-2 text-foreground/75">A fresh rolling seven-day report appears only after the next source checks pass. Bookmark the reports index and check back tomorrow for the latest measured mix, carbon and clean-electricity windows.</p>
+          <Link
+            to="/reports/"
+            className="mt-4 inline-flex rounded-md border border-primary/30 px-4 py-2 text-cosmic-cyan hover:bg-primary/10"
+            onClick={() => trackMeasurement(returnPromptMeasurement(report.slug))}
+          >
+            View the latest reports
+          </Link>
+        </aside>
 
         <section>
           <h2 className="text-2xl font-semibold text-primary mb-3">The reporting period in key numbers</h2>

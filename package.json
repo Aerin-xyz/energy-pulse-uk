@@ -24,7 +24,8 @@
     "validate:report": "node scripts/validate-report-all-days.mjs",
     "replay:report": "node scripts/replay-report-validation.mjs",
     "check:initial-content": "node scripts/check-initial-content.mjs",
-    "test:initial-content": "node --test tests/initial-content.test.mjs && playwright test tests/initial-content.spec.ts"
+    "test:initial-content": "node --test tests/initial-content.test.mjs && playwright test tests/initial-content.spec.ts",
+    "test:consent": "NO_PROXY=127.0.0.1,localhost,energymix.info no_proxy=127.0.0.1,localhost,energymix.info playwright test --config=playwright.consent.config.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
