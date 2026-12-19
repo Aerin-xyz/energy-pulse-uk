@@ -1,0 +1,8 @@
+date,time_basis,periods,metered_status,metered_mwh,metered_average_mw,wind_hydro_share_percent,solar_status,solar_estimate_mwh,embedded_wind_status,embedded_wind_estimate_mwh,carbon_status,mean_actual_gco2_per_kwh
+2026-12-12,Europe/London,48,passed,739971.5,30832.145833333332,33.192697286314406,passed,10242.5,passed,45564.5,unavailable,
+2026-12-13,Europe/London,48,passed,699522,29146.75,55.751856267565564,passed,8177,passed,61377.5,unavailable,
+2026-12-14,Europe/London,48,passed,843248.5,35135.354166666664,47.76782881914406,passed,6642,passed,80276.5,passed,119.39583333333333
+2026-12-15,Europe/London,48,passed,754396.5,31433.1875,48.0264688396619,passed,7576,passed,67300.5,passed,116.125
+2026-12-16,Europe/London,48,passed,673816,28075.666666666668,42.482665890985075,passed,4686,passed,44274.5,passed,126.3125
+2026-12-17,Europe/London,48,passed,802827.5,33451.145833333336,47.691316004994846,passed,17683,passed,86543,passed,114.47916666666667
+2026-12-18,Europe/London,48,passed,722765,30115.208333333332,54.043707152393935,passed,14611.5,passed,73277,passed,91
