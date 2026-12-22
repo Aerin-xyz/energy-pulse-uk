@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-21T16:16:23.236Z",
+  "generatedAt": "2026-12-22T14:39:00.912Z",
   "reports": [
     {
-      "slug": "/reports/weekly/2026-12-20",
-      "date": "2026-12-21",
-      "title": "GB Metered Electricity Generation: 2026-12-14–2026-12-20",
-      "period": "2026-12-14 to 2026-12-20",
+      "slug": "/reports/weekly/2026-12-21",
+      "date": "2026-12-22",
+      "title": "GB Metered Electricity Generation: 2026-12-15–2026-12-21",
+      "period": "2026-12-15 to 2026-12-21",
       "intro": "Seven complete Europe/London reporting days. Provisional, source-revisable readings; this is not a whole-system generation total.",
-      "summary": "Transmission-metered generation excluding pumped storage averaged 29.85 GW. Wind and natural hydro supplied 45.87% of that metered energy. Embedded estimates and imports are excluded.",
+      "summary": "Transmission-metered generation excluding pumped storage averaged 29.60 GW. Wind and natural hydro supplied 43.55% of that metered energy. Embedded estimates and imports are excluded.",
       "takeaway": "Historical generation comparisons do not establish the cheapest or lowest-carbon time to use electricity today.",
       "metrics": [
         [
           "Average transmission-metered generation",
-          "29.85 GW"
+          "29.60 GW"
         ],
         [
           "Metered energy excluding pumped storage",
-          "5015487.50 MWh"
+          "4972171.00 MWh"
         ],
         [
           "Wind + natural hydro share of metered generation",
-          "45.87%"
+          "43.55%"
         ],
         [
           "Highest daily-average metered wind",
-          "16.30 GW on 2026-12-14"
+          "15.64 GW on 2026-12-18"
         ],
         [
           "Highest daily-average metered gas",
-          "10.61 GW on 2026-12-14"
+          "13.51 GW on 2026-12-21"
         ]
       ],
       "drivers": [
-        "Highest daily-average metered wind: 16.30 GW on 2026-12-14.",
-        "Highest daily-average metered gas: 10.61 GW on 2026-12-14.",
-        "Pumped storage is separate: -3095.00 MWh signed net energy across the window; excluded from the generation denominator."
+        "Highest daily-average metered wind: 15.64 GW on 2026-12-18.",
+        "Highest daily-average metered gas: 13.51 GW on 2026-12-21.",
+        "Pumped storage is separate: -2899.00 MWh signed net energy across the window; excluded from the generation denominator."
       ],
       "cleanestPeriods": [],
       "higherCarbonPeriods": [],
       "highlights": [
         {
           "label": "Embedded solar estimate",
-          "value": "Embedded solar: 0.50 GW average across 2026-12-14–2026-12-20; NESO estimate, not included in metered totals."
+          "value": "Embedded solar: 0.50 GW average across 2026-12-15–2026-12-21; NESO estimate, not included in metered totals."
         },
         {
           "label": "Embedded wind estimate",
-          "value": "Embedded wind: 2.61 GW average across 2026-12-14–2026-12-20; NESO estimate, not included in metered totals."
+          "value": "Embedded wind: 2.37 GW average across 2026-12-15–2026-12-21; NESO estimate, not included in metered totals."
         },
         {
           "label": "Carbon intensity",
@@ -54,17 +54,17 @@
       ],
       "methodologyNote": "Elexon transmission-metered generation; excludes imports, embedded estimates and pumped storage. Renewable share is wind plus natural hydro, excluding biomass. MW interval averages are integrated over half-hour durations. Optional estimates are not added to the denominator. Every included module requires all intervals across the entire window. Latest published Elexon revisions at retrieval are selected; conflicting equal-timestamp records fail validation. Original source responses and hashes are retained. Source-faithful validation is not independent certification. Publication remains provisional; later collections retain revised source evidence without silently rewriting archived reports.",
       "coverage": {
-        "from": "2026-12-14",
-        "to": "2026-12-20",
+        "from": "2026-12-15",
+        "to": "2026-12-21",
         "days": 7,
         "reportingDates": [
-          "2026-12-14",
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
           "2026-12-19",
-          "2026-12-20"
+          "2026-12-20",
+          "2026-12-21"
         ],
         "timeBasis": "Europe/London",
         "definitionVersion": "authoritative-report-v3",
@@ -74,65 +74,65 @@
         "status": "passed",
         "days": 7,
         "timeBasis": "Europe/London",
-        "evidencePath": "/data/validation/reports/2026-12-20/41f91511e60c52626f16/manifest.json",
-        "dailyCsv": "/data/validation/reports/2026-12-20/41f91511e60c52626f16/daily.csv",
-        "checkedAt": "2026-12-21T16:16:23.236Z"
+        "evidencePath": "/data/validation/reports/2026-12-21/7cbcd2b132988e6a21eb/manifest.json",
+        "dailyCsv": "/data/validation/reports/2026-12-21/7cbcd2b132988e6a21eb/daily.csv",
+        "checkedAt": "2026-12-22T14:39:00.912Z"
       },
       "modules": {
         "metered": {
           "status": "passed",
           "completeDays": 7,
           "expectedDays": 7,
-          "totalMWh": 5015487.5,
-          "averageMW": 29854.092261904763,
-          "renewableShare": 45.874553570315946,
-          "signedStorageMWh": -3095
+          "totalMWh": 4972171,
+          "averageMW": 29596.255952380954,
+          "renewableShare": 43.54930673140566,
+          "signedStorageMWh": -2899
         },
         "solar": {
           "status": "passed",
           "completeDays": 7,
           "expectedDays": 7,
-          "totalMWh": 83840,
-          "averageMW": 499.04761904761904
+          "totalMWh": 83823,
+          "averageMW": 498.94642857142856
         },
         "embeddedWind": {
           "status": "passed",
           "completeDays": 7,
           "expectedDays": 7,
-          "totalMWh": 438034,
-          "averageMW": 2607.345238095238
+          "totalMWh": 397434.5,
+          "averageMW": 2365.6815476190477
         },
         "carbon": {
           "status": "unavailable",
-          "completeDays": 5,
+          "completeDays": 4,
           "expectedDays": 7
         }
       },
       "publicationStatus": "provisional; source records may be revised"
     }
   ],
-  "latestReportSlug": "/reports/weekly/2026-12-20",
+  "latestReportSlug": "/reports/weekly/2026-12-21",
   "yesterday": {
     "slug": "/yesterday",
-    "date": "2026-12-20",
-    "title": "GB Metered Electricity Summary: 2026-12-20",
-    "summary": "On 2026-12-20, transmission-metered generation excluding pumped storage averaged 25.39 GW. Wind and natural hydro supplied 33.44% of metered energy. Imports and embedded estimates are excluded; source data may be revised.",
+    "date": "2026-12-21",
+    "title": "GB Metered Electricity Summary: 2026-12-21",
+    "summary": "On 2026-12-21, transmission-metered generation excluding pumped storage averaged 33.33 GW. Wind and natural hydro supplied 33.42% of metered energy. Imports and embedded estimates are excluded; source data may be revised.",
     "metrics": [
       [
         "Average transmission-metered generation",
-        "25.39 GW"
+        "33.33 GW"
       ],
       [
         "Wind + natural hydro share",
-        "33.44%"
+        "33.42%"
       ],
       [
         "Average metered wind",
-        "7.83 GW"
+        "10.46 GW"
       ],
       [
         "Embedded solar estimate (separate)",
-        "0.46 GW"
+        "0.18 GW"
       ]
     ]
   },
@@ -140,22 +140,22 @@
     "highestRenewableShare": {
       "value": "54.04%",
       "date": "2026-12-18",
-      "text": "Window 2026-12-14–2026-12-20: highest daily wind + natural hydro share of metered generation was 54.04% on 2026-12-18. Excludes embedded estimates, biomass and pumped storage."
+      "text": "Window 2026-12-15–2026-12-21: highest daily wind + natural hydro share of metered generation was 54.04% on 2026-12-18. Excludes embedded estimates, biomass and pumped storage."
     },
     "highestWindGeneration": {
-      "value": "16.30 GW",
-      "date": "2026-12-14",
-      "text": "Window 2026-12-14–2026-12-20: highest daily-average metered wind was 16.30 GW on 2026-12-14."
+      "value": "15.64 GW",
+      "date": "2026-12-18",
+      "text": "Window 2026-12-15–2026-12-21: highest daily-average metered wind was 15.64 GW on 2026-12-18."
     },
     "highestGasGeneration": {
-      "value": "10.61 GW",
-      "date": "2026-12-14",
-      "text": "Window 2026-12-14–2026-12-20: highest daily-average metered gas was 10.61 GW on 2026-12-14."
+      "value": "13.51 GW",
+      "date": "2026-12-21",
+      "text": "Window 2026-12-15–2026-12-21: highest daily-average metered gas was 13.51 GW on 2026-12-21."
     },
     "highestSolarGeneration": {
       "value": "0.85 GW",
       "date": "2026-12-19",
-      "text": "Window 2026-12-14–2026-12-20: highest daily-average embedded solar estimate was 0.85 GW on 2026-12-19, from NESO. Not metered generation."
+      "text": "Window 2026-12-15–2026-12-21: highest daily-average embedded solar estimate was 0.85 GW on 2026-12-19, from NESO. Not metered generation."
     }
   },
   "socialPosts": []
